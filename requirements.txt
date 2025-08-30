@@ -1,0 +1,6 @@
+snscrape
+pandas>=2.0
+pyarrow
+scikit-learn
+matplotlib
+tqdm
